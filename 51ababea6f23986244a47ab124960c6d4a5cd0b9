@@ -1,0 +1,24 @@
+.github/workflows/claude-review.yml
+  7861ab906c34e79d 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.10",
+  "base_commit_sha": "51ababea6f23986244a47ab124960c6d4a5cd0b9",
+  "prompts": {
+    "7861ab906c34e79d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa753167-ced4-44d0-b7c1-0c4eb5aead96",
+        "model": "claude-opus-4.7"
+      },
+      "human_author": "wyc",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/94f73b0ace66c4d74476322e827388ceb9e917513da4ddc74dd8e071e1fb6f5c"
+    }
+  }
+}
