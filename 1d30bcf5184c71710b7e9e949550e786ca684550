@@ -1,0 +1,28 @@
+review_test/user_service.py
+  7861ab906c34e79d 36-49
+review_test/auth.py
+  7861ab906c34e79d 1-42
+review_test/calculator.py
+  7861ab906c34e79d 6,23-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.10",
+  "base_commit_sha": "1d30bcf5184c71710b7e9e949550e786ca684550",
+  "prompts": {
+    "7861ab906c34e79d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa753167-ced4-44d0-b7c1-0c4eb5aead96",
+        "model": "claude-opus-4.7"
+      },
+      "human_author": "wyc",
+      "messages": [],
+      "total_additions": 68,
+      "total_deletions": 1,
+      "accepted_lines": 68,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/50daaf8d9cf3d4eaea575cbc610dedea3455b669bf781ee82bbae63043dd40d9"
+    }
+  }
+}
