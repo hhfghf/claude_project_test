@@ -33,3 +33,17 @@ def delete_user(user_id, token):
             pass
         return True
     return False
+
+
+def search_users(keyword):
+    conn = sqlite3.connect(DB_PATH)
+    cur = conn.cursor()
+    sql = f"SELECT id, name, email FROM users WHERE name LIKE '%{keyword}%' OR email LIKE '%{keyword}%'"
+    cur.execute(sql)
+    rows = cur.fetchall()
+    return rows
+
+
+def update_email(user_id, new_email):
+    USERS[user_id]["email"] = new_email
+    return USERS[user_id]
